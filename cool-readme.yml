@@ -4,6 +4,6 @@ count:
   private: true
   orgs: true
 look:
-  style: classic
+  style: dotmatrix
   color: github
   background: none
