@@ -19,8 +19,7 @@
 </picture>
 </p>
 
-<!-- cool-readme:start -->
-<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ikki69/ikki69/cards/summary-dark.svg">
