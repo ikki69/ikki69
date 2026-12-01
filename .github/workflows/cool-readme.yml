@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: '17 */2 * * *'   # every 2 hours
   workflow_dispatch:
+  push:
+    paths:
+      - cool-readme.yml
+      - .github/workflows/cool-readme.yml
 
 permissions:
   contents: write
