@@ -4,5 +4,5 @@ count:
   orgs: true
 look:
   style: dotmatrix
-  color: github
+  color: green
   background: none
